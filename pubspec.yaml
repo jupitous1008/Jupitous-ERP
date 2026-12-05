@@ -1,0 +1,68 @@
+
+name: jupitous_erp
+description: "JUPITOUS ERP Application"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  mobile_scanner: ^7.5.0
+  sqflite: ^2.4.5
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  shared_preferences: ^2.5.6
+  firebase_core: ^5.1.0
+  cloud_firestore: ^7.1.0
+  flutter_email_sender: ^8.0.0
+#  flutter_native_splash: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/jupitous_fab_icon.png"
+
+
+
+#flutter_native_splash:
+#  color: "#001D50"
+#  image: "assets/images/jupitous_splash.png"
+#  fullscreen: true
+#  android: true
+#  ios: true
+#
+#  android_12:
+#    color: "#001D50"
+#    image: "assets/images/jupitous_splash.png"
+
